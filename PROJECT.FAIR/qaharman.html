@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NUR.BET — Humanity & Knowledge</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Georgia", serif;
+        background: linear-gradient(135deg, #0835b0, #6fd3f5);
+        color: #fff;
+        overflow-x: hidden;
+      }
+      .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 70px;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(10px);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 60px;
+        z-index: 1000;
+      }
+      .navbar h1 {
+        font-size: 24px;
+        letter-spacing: 2px;
+        font-weight: 600;
+      }
+      .nav-links {
+        display: flex;
+        gap: 30px;
+      }
+      .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        transition: 0.3s;
+      }
+      .nav-links a:hover {
+        color: #ffd700;
+        text-shadow: 0 0 8px #ffd700;
+      }
+      .hero {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 0 20px;
+        background: url("https://images.unsplash.com/photo-1533055640609-24b498dfd89f?auto=format&fit=crop&w=1600&q=80")
+          center/cover no-repeat;
+        background-attachment: fixed;
+        position: relative;
+      }
+      .hero::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.4);
+      }
+      .hero h2 {
+        font-size: 56px;
+        z-index: 1;
+        color: #fff;
+        text-shadow: 0 0 15px #000;
+      }
+      .hero p {
+        font-size: 22px;
+        margin-top: 20px;
+        max-width: 700px;
+        z-index: 1;
+      }
+      section {
+        padding: 100px 80px;
+      }
+
+      .quote-block {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: center;
+        gap: 60px;
+        margin-bottom: 150px;
+      }
+
+      .quote-block img {
+        width: 350px;
+        height: 350px;
+        border-radius: 50%;
+        object-fit: cover;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        transition: 0.5s;
+      }
+      .quote-block img:hover {
+        transform: scale(1.05);
+      }
+
+      .quote-text {
+        max-width: 450px;
+        color: #fff;
+        font-size: 20px;
+        line-height: 1.6;
+        opacity: 0;
+        transform: translateY(40px);
+        transition: all 1s ease;
+      }
+      .quote-text.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .quote-author {
+        margin-top: 10px;
+        font-size: 18px;
+        color: #ffd700;
+      }
+      .hall {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        padding: 60px;
+        margin-top: 50px;
+      }
+      .hall h3 {
+        text-align: center;
+        font-size: 40px;
+        margin-bottom: 40px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+      }
+      .card {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        padding: 20px;
+        text-align: center;
+        transition: 0.4s;
+      }
+      .card:hover {
+        transform: translateY(-10px);
+        background: rgba(255, 255, 255, 0.2);
+      }
+      .card img {
+        width: 100%;
+        height: 300px;
+        border-radius: 15px;
+        object-fit: cover;
+        margin-bottom: 15px;
+      }
+      .card p {
+        font-size: 20px;
+        font-weight: bold;
+      }
+      footer {
+        background: #0d3d80;
+        padding: 40px;
+        text-align: center;
+        color: white;
+        font-size: 18px;
+      }
+
+      @media (max-width: 768px) {
+        .hero h2 {
+          font-size: 36px;
+        }
+        section {
+          padding: 60px 20px;
+        }
+        .quote-block {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <h1>NUR.BET</h1>
+      <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#hall">Hall of Fame</a>
+        <a href="#">Search</a>
+        <a href="#">Sign In</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <h2>OUR MISSION — TO REMAIN HUMAN</h2>
+      <p>
+        and bring humanity back to its roots through kindness, wisdom, and the
+        legacy of great minds.
+      </p>
+    </div>
+    <section>
+      <div class="quote-block">
+        <img
+          src="prophet-muhammad-in-islamic-calligraphy-royalty-free-illustration-1676318571.jpg.avif"
+          alt="Prophet Muhammad"
+        />
+        <div class="quote-text">
+          <p>“AMALDARDUN EN ABZALU — BASQAGA PAIDA AKELETINI.”</p>
+          <p class="quote-author">— PROPHET MUHAMMAD ﷺ</p>
+        </div>
+      </div>
+
+      <div class="quote-block">
+        <div class="quote-text">
+          <p>
+            “ZHANA ADAMZAT QARU MEN EMES — OI ZHANE ZHANASHYRLYQPEN SOGULADU.”
+          </p>
+          <p class="quote-author">— NIKOLA TESLA</p>
+        </div>
+        <img src="Teslathinker.jpg" alt="Nikola Tesla" />
+      </div>
+
+      <div class="quote-block">
+        <img src="Unknown.jpeg" alt="Albert Einstein" />
+        <div class="quote-text">
+          <p>
+            “TEK BASQALAR USHIN SURILGEN OMIR — NAGIZ OMIR DEP ATALUGA LAIUQ.”
+          </p>
+          <p class="quote-author">— ALBERT EINSTEIN</p>
+        </div>
+      </div>
+    </section>
+    <section id="hall" class="hall">
+      <h3>Hall of Fame</h3>
+      <div class="grid">
+        <div class="card">
+          <img src="tu/abai.jpg" alt="Abai" />
+          <p>Abai K.</p>
+        </div>
+        <div class="card">
+          <img src="tu/ku.jpg" alt="Dinmukhammed" />
+          <p>Dinmukhammed K.</p>
+        </div>
+        <div class="card">
+          <img src="tu/mo.jpg" alt="Baurzhan" />
+          <p>Baurzhan M.</p>
+        </div>
+        <div class="card">
+          <img src="tu/moz.jpg" alt="Mozart" />
+          <p>Amadeus M.</p>
+        </div>
+        <div class="card">
+          <img src="tu/st.jpg" alt="Steve Jobs" />
+          <p>Steve J.</p>
+        </div>
+        <div class="card">
+          <img src="tu/zu.jpg" alt="Zuckerberg" />
+          <p>Mark Z.</p>
+        </div>
+      </div>
+    </section>
+    <footer>© 2025 NUR.BET — Humanity. Knowledge. Kindness.</footer>
+
+    <script>
+      const elements = document.querySelectorAll(".quote-text");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+            }
+          });
+        },
+        { threshold: 0.3 }
+      );
+
+      elements.forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>

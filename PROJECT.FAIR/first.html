@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NURBET</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Poppins", Arial, sans-serif;
+        background-color: #f5f7fa;
+        color: #222;
+        scroll-behavior: smooth;
+      }
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: #3b4cca;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 80px;
+        z-index: 1000;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+      }
+      header h1 {
+        font-size: 28px;
+        letter-spacing: 2px;
+        font-weight: 700;
+      }
+      nav {
+        display: flex;
+        gap: 30px;
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        transition: 0.3s;
+      }
+      nav a:hover {
+        color: #ffeb3b;
+      }
+      .buttons {
+        display: flex;
+        gap: 15px;
+        align-items: center;
+      }
+      .btn {
+        background-color: white;
+        color: #3b4cca;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 25px;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+      .btn:hover {
+        transform: scale(1.05);
+        background-color: #ffeb3b;
+        color: #222;
+      }
+      .hero {
+        margin-top: 100px;
+        text-align: center;
+        padding: 120px 20px;
+        background: linear-gradient(135deg, #3b4cca, #6c63ff);
+        color: white;
+      }
+      .hero h2 {
+        font-size: 48px;
+        max-width: 800px;
+        margin: 0 auto 20px;
+      }
+      .hero p {
+        font-size: 20px;
+        opacity: 0.9;
+      }
+      section {
+        padding: 100px 80px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+      }
+      section h3 {
+        font-size: 36px;
+        color: #3b4cca;
+        text-align: center;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        width: 100%;
+        max-width: 1200px;
+      }
+      .card {
+        background-color: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s;
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      .card img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+      }
+      .card p {
+        padding: 15px;
+        font-size: 16px;
+        text-align: center;
+      }
+      .card:hover {
+        transform: scale(1.03);
+      }
+      .show {
+        opacity: 1 !important;
+        transform: translateY(0) !important;
+        transition: 0.8s ease-out;
+      }
+      footer {
+        background-color: #3b4cca;
+        color: white;
+        text-align: center;
+        padding: 40px 20px;
+        font-size: 18px;
+      }
+      @media (max-width: 900px) {
+        header {
+          flex-direction: column;
+          gap: 10px;
+          padding: 20px;
+        }
+
+        nav {
+          gap: 20px;
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+
+        .buttons {
+          margin-top: 10px;
+        }
+
+        .hero h2 {
+          font-size: 32px;
+        }
+
+        section {
+          padding: 60px 20px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>NURBET</h1>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#charity">Charity</a>
+        <a href="#education">Education</a>
+        <a href="#history">History</a>
+        <a href="#future">Future</a>
+      </nav>
+      <div class="buttons">
+        <a href="curses.html" class="btn">More</a>
+        <a href="qaharman.html" class="btn">Hall of Fame</a>
+        <a href="sign.html" class="btn">Sign In</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h2>OUR MISSION IS TO REMAIN HUMAN AND RETURN HUMANITY TO ITS ROOTS</h2>
+      <p>Kindness • Knowledge • Civilization</p>
+    </section>
+
+    <section id="charity">
+      <h3>Charity and Humanity</h3>
+      <div class="grid">
+        <div class="card">
+          <img src="firs-images/SADAQA.jpg" alt="Charity" />
+          <p>Helping others is the essence of humanity.</p>
+        </div>
+        <div class="card">
+          <img
+            src="firs-images/Medical staff Vectors - Download Free High-Quality Vectors from Freepik | Freepik.jpg"
+            alt="Medicine"
+          />
+          <p>Doctors — the protectors of life.</p>
+        </div>
+        <div class="card">
+          <img
+            src="firs-images/Community Garden Perks_ Health & Social Benefits.jpg"
+            alt="Community"
+          />
+          <p>Building a better world starts with community.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h3>Education and Knowledge</h3>
+      <div class="grid">
+        <div class="card">
+          <img src="firs-images/Astronomy 🪐.jpg" alt="Astronomy" />
+          <p>Knowledge expands the universe within us.</p>
+        </div>
+        <div class="card">
+          <img
+            src="firs-images/Nanotechnology Poster Templates.jpg"
+            alt="Science"
+          />
+          <p>Innovation begins with curiosity.</p>
+        </div>
+        <div class="card">
+          <img src="firs-images/Mathematik Wallpaper.jpg" alt="Math" />
+          <p>Mathematics — the language of creation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="history">
+      <h3>History and Civilization</h3>
+      <div class="grid">
+        <div class="card">
+          <img
+            src="firs-images/historians-article_hero_857x374_HISTORY_YOU_SHOULD_KNOW_V2_kpbjs1.avif"
+            alt="History"
+          />
+          <p>History — the source of all knowledge.</p>
+        </div>
+        <div class="card">
+          <img src="roman/fall.jpg" alt="Rome" />
+          <p>The Roman Empire — the architecture of power.</p>
+        </div>
+        <div class="card">
+          <img src="islam/teach.jpg" alt="Islamic Golden Age" />
+          <p>The Arabic Khalifat — a light of science and faith.</p>
+        </div>
+        <div class="card">
+          <img src="greece/The Parthenon - Athens, Greece.jpg" alt="Greece" />
+          <p>Ancient Greece — cradle of philosophy.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="future">
+      <h3>Professions that Shape the Future</h3>
+      <div class="grid">
+        <div class="card">
+          <img src="firs-images/operate.jpg" alt="Medicine" />
+          <p>Medicine evolves, but humanity remains essential.</p>
+        </div>
+        <div class="card">
+          <img src="professiion/farm.jpg" alt="Farming" />
+          <p>Feeding the world begins with soil and care.</p>
+        </div>
+        <div class="card">
+          <img src="professiion/NASA 1961.jpg" alt="Space" />
+          <p>Exploring beyond — the next frontier of humankind.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 NURBET — Hall of Humanity & Knowledge</p>
+    </footer>
+
+    <script>
+      const cards = document.querySelectorAll(".card");
+
+      function revealOnScroll() {
+        const trigger = window.innerHeight * 0.85;
+        cards.forEach((card) => {
+          const rect = card.getBoundingClientRect();
+          if (rect.top < trigger) {
+            card.classList.add("show");
+          }
+        });
+      }
+      window.addEventListener("scroll", revealOnScroll);
+      revealOnScroll();
+    </script>
+  </body>
+</html>
